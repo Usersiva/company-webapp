@@ -1,2 +1,4 @@
 # company-webapp
-Company web application Git practice
+Company WebApp
+Version: 1.0
+Environment: Development
